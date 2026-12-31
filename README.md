@@ -9,7 +9,7 @@ Kho lưu trữ mã nguồn, kết quả khai phá thực tế trên bộ dữ li
 ## 1. Giao diện 3D tương tác (Offline WebGL Viewer)
 
 * File tự chứa 100% offline: [`evidence/base_map_3d_viewer.html`](evidence/base_map_3d_viewer.html) (`17.6 MB`)
-* *(Mở trực tiếp tại: `https://nguyenquanghuy091204.github.io/nuScenes_data/evidence/base_map_3d_viewer.html`)*
+* *(Mở trực tiếp tại: [`https://nguyenquanghuy091204.github.io/nuScenes_data/evidence/base_map_3d_viewer.html`])*
 * **Tính năng chính:**
   * Hiển thị **640,000 điểm 3D SLAM** (ghép đủ `382/382` sweeps `LIDAR_TOP` 20 Hz, `Ground 0.05 m` giữ 100% điểm vạch sơn + `Structure 0.10 m`).
   * Chế độ màu **`HD High-Contrast (Dịu mắt)`** & **`Màu thực RGB từ 6 Camera`** (phủ `93.6%`, có Z-buffer & che vật thể động).
