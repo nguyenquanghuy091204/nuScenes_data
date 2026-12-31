@@ -1,0 +1,10 @@
+numpy<2
+scipy
+matplotlib
+opencv-python-headless
+pyquaternion
+shapely
+scikit-learn
+open3d
+kiss-icp
+nuscenes-devkit

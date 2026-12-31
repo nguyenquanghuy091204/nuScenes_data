@@ -1,0 +1,87 @@
+{
+  "scene": "scene-0061",
+  "map_name": "singapore-onenorth",
+  "kiss_icp_version": "1.3.0",
+  "params": {
+    "min_range_m": 2.2,
+    "max_range_m": 55.0,
+    "deskew": false,
+    "deskew_reason": "nuScenes .pcd.bin không có timestamp từng điểm",
+    "kiss_icp_voxel_m": 0.5,
+    "map_ground_voxel_m": 0.05,
+    "map_struct_voxel_m": 0.1,
+    "merge_stride": 1,
+    "dynamic_box_margin_m": 0.35,
+    "sor_neighbors": 12,
+    "sor_std_ratio": 2.8
+  },
+  "reference_note": "ego_pose nuScenes có z=0 (localization 2D trên LiDAR map), chỉ dùng làm mốc tham chiếu XY + Yaw, không phải GT 6-DoF 3D độc lập.",
+  "sweeps_used_for_slam": 382,
+  "sweeps_merged_for_map": 382,
+  "total_instances": 227,
+  "dynamic_instances_filtered": 58,
+  "dynamic_points_removed": 176559,
+  "slam_runtime_s": 14.79,
+  "slam_fps_cpu": 25.8,
+  "dist_ref_m": 91.31,
+  "dist_slam_m": 91.21,
+  "ate_rmse_2d_m": 0.1361,
+  "ate_umeyama_2d_m": 0.0697,
+  "ate_rmse_3d_m": 0.7715,
+  "max_err_2d_m": 0.2444,
+  "end_point_drift_2d_m": 0.0911,
+  "drift_pct_of_dist": 0.1,
+  "yaw_rmse_deg": 0.081,
+  "yaw_max_deg": 0.224,
+  "rpe_1frame_trans_m": 0.012,
+  "rpe_1frame_rot_deg": 0.049,
+  "rpe_1sec_trans_m": 0.0543,
+  "rpe_1sec_rot_deg": 0.091,
+  "chamfer_mean_m": 0.4043,
+  "chamfer_p95_m": 1.6539,
+  "slam_map_points": 2558260,
+  "slam_ground_points": 1529485,
+  "slam_struct_points": 1028775,
+  "slam_ground_std_z_m": 0.1113,
+  "ref_map_points": 1556573,
+  "voxel_ablation_ground": [
+    {
+      "voxel_m": 0.05,
+      "ground_points": 1529485,
+      "high_intensity_pts_ge35": 224250,
+      "ratio_vs_005": 1.0
+    },
+    {
+      "voxel_m": 0.1,
+      "ground_points": 475490,
+      "high_intensity_pts_ge35": 57075,
+      "ratio_vs_005": 0.311
+    },
+    {
+      "voxel_m": 0.12,
+      "ground_points": 340334,
+      "high_intensity_pts_ge35": 39109,
+      "ratio_vs_005": 0.223
+    },
+    {
+      "voxel_m": 0.2,
+      "ground_points": 126659,
+      "high_intensity_pts_ge35": 12155,
+      "ratio_vs_005": 0.083
+    }
+  ],
+  "origin_global_xy": [
+    411.304,
+    1180.89
+  ],
+  "extent_local": [
+    -40.104,
+    34.196,
+    -101.29,
+    25.01
+  ],
+  "rgb_cameras_used": 234,
+  "rgb_keyframes_embedded": 39,
+  "slam_rgb_coverage_pct": 93.6,
+  "ref_rgb_coverage_pct": 96.0
+}

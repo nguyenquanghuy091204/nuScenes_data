@@ -1,0 +1,30 @@
+# Dữ liệu gốc nuScenes (5.6 GB — không tái phân phối theo giấy phép CC BY-NC-SA 4.0)
+data/
+
+# Môi trường ảo Python & cache
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Thư mục tạm & bản cũ
+outputs/
+
+# File nhị phân đám mây điểm / payload nặng (có thể sinh lại từ scripts/)
+evidence/*.ply
+evidence/*.npz
+evidence/08_keyframes_media.json
+evidence/08_live_sweeps.json
+
+# Các file kết quả bản cũ trùng lặp
+evidence/08_*scene-0061*
+evidence/08a_slam_vs_ego_trajectory.png
+evidence/08a_slam_vs_ref_trajectory.png
+evidence/08b_slam_basemap_vs_nuscenes_basemap.png
+evidence/08_slam_metrics.txt
+evidence/08_slam_run_log.txt
+evidence/08_slam_summary.txt
+evidence/08_basemap_crop_scene0061.png
+evidence/10_*
+evidence/10a_*
+evidence/10b_*

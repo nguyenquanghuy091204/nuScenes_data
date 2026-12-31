@@ -1,0 +1,110 @@
+======================================================================
+1. CÁC FILE BẢN ĐỒ HIỆN CÓ TRONG data/nuscenes/maps/
+======================================================================
+  maps/36092f0b03a857c6a3403e25b4b7aab3.png (1.47 MB)
+  maps/37819e65e09e5547b8a3ceaefba56bb2.png (1.34 MB)
+  maps/53992ee3023e5494b90c316c183be829.png (1.01 MB)
+  maps/93406b464a165eaba6d9de76ca09f5da.png (1.70 MB)
+  maps/LICENSE (0.02 MB)
+  maps/basemap/boston-seaport.png (132.15 MB)
+  maps/basemap/singapore-hollandvillage.png (149.75 MB)
+  maps/basemap/singapore-onenorth.png (56.08 MB)
+  maps/basemap/singapore-queenstown.png (62.72 MB)
+  maps/expansion/boston-seaport.json (15.49 MB)
+  maps/expansion/singapore-hollandvillage.json (7.82 MB)
+  maps/expansion/singapore-onenorth.json (13.17 MB)
+  maps/expansion/singapore-queenstown.json (10.50 MB)
+  maps/prediction/prediction_scenes.json (3.29 MB)
+
+======================================================================
+2. THÔNG TIN BẢNG map.json (RASTER MASKS)
+======================================================================
+  token=53992ee3... | category=semantic_prior | file=maps/53992ee3023e5494b90c316c183be829.png | logs=26
+  token=36092f0b... | category=semantic_prior | file=maps/36092f0b03a857c6a3403e25b4b7aab3.png | logs=37
+  token=93406b46... | category=semantic_prior | file=maps/93406b464a165eaba6d9de76ca09f5da.png | logs=15
+  token=37819e65... | category=semantic_prior | file=maps/37819e65e09e5547b8a3ceaefba56bb2.png | logs=5
+Saved: /home/huy-nq/.gemini/antigravity/scratch/nuscenes_exploration/evidence/06a_raster_map_with_trajectory.png
+
+======================================================================
+3. ĐÃ PHÁT HIỆN MAP EXPANSION v1.3 — THỐNG KÊ LAYERS
+======================================================================
+
+  [boston-seaport.json] (version=1.3)
+    - polygon           :   6504 records
+    - line              :   6459 records
+    - node              :  38565 records
+    - drivable_area     :      2 records
+    - road_segment      :    928 records
+    - road_block        :    969 records
+    - lane              :   1215 records
+    - ped_crossing      :    340 records
+    - walkway           :    301 records
+    - stop_line         :    775 records
+    - carpark_area      :    275 records
+    - road_divider      :    377 records
+    - lane_divider      :    671 records
+    - traffic_light     :    307 records
+    - canvas_edge       :      2 records
+    - connectivity      :   2846 records
+    - arcline_path_3    :   2846 records
+    - lane_connector    :   1631 records
+
+  [singapore-hollandvillage.json] (version=1.3)
+    - polygon           :   2739 records
+    - line              :   2424 records
+    - node              :  22995 records
+    - drivable_area     :    426 records
+    - road_segment      :    167 records
+    - road_block        :    387 records
+    - lane              :    601 records
+    - ped_crossing      :     28 records
+    - walkway           :    498 records
+    - stop_line         :    300 records
+    - carpark_area      :      0 records
+    - road_divider      :    107 records
+    - lane_divider      :    220 records
+    - traffic_light     :    119 records
+    - canvas_edge       :      2 records
+    - arcline_path_3    :   1320 records
+    - connectivity      :   1320 records
+    - lane_connector    :    719 records
+
+  [singapore-onenorth.json] (version=1.3)
+    - polygon           :   4886 records
+    - line              :   3845 records
+    - node              :  37740 records
+    - drivable_area     :      1 records
+    - road_segment      :    783 records
+    - road_block        :    645 records
+    - lane              :    936 records
+    - ped_crossing      :    120 records
+    - walkway           :    838 records
+    - stop_line         :    451 records
+    - carpark_area      :     39 records
+    - road_divider      :    152 records
+    - lane_divider      :    357 records
+    - traffic_light     :    127 records
+    - canvas_edge       :      2 records
+    - arcline_path_3    :   2002 records
+    - connectivity      :   2002 records
+    - lane_connector    :   1066 records
+
+  [singapore-queenstown.json] (version=1.3)
+    - polygon           :   3570 records
+    - line              :   3682 records
+    - node              :  31564 records
+    - drivable_area     :    219 records
+    - road_segment      :    260 records
+    - road_block        :    676 records
+    - lane              :    910 records
+    - ped_crossing      :     75 records
+    - walkway           :    457 records
+    - stop_line         :    437 records
+    - carpark_area      :     40 records
+    - road_divider      :    172 records
+    - lane_divider      :    257 records
+    - traffic_light     :     81 records
+    - canvas_edge       :      2 records
+    - arcline_path_3    :   2083 records
+    - connectivity      :   2083 records
+    - lane_connector    :   1173 records

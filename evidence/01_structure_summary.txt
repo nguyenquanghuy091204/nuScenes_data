@@ -1,0 +1,55 @@
+======================================================================
+1. CẤU TRÚC THƯ MỤC & DUNG LƯỢNG THỰC TẾ
+======================================================================
+  [FILE] .v1.0-mini.txt         |      0.0 MB
+  [DIR ] maps                   |      4 files |      5.5 MB
+  [DIR ] samples                |   4848 files |    694.5 MB
+  [DIR ] sweeps                 |  26358 files |   4394.2 MB
+  [DIR ] v1.0-mini              |     13 files |     31.7 MB
+
+Subfolders trong samples/ và sweeps/:
+  samples/: CAM_BACK (404), CAM_BACK_LEFT (404), CAM_BACK_RIGHT (404), CAM_FRONT (404), CAM_FRONT_LEFT (404), CAM_FRONT_RIGHT (404), LIDAR_TOP (404), RADAR_BACK_LEFT (404), RADAR_BACK_RIGHT (404), RADAR_FRONT (404), RADAR_FRONT_LEFT (404), RADAR_FRONT_RIGHT (404)
+  sweeps/: CAM_BACK (1911), CAM_BACK_LEFT (1923), CAM_BACK_RIGHT (1938), CAM_FRONT (1938), CAM_FRONT_LEFT (1940), CAM_FRONT_RIGHT (1934), LIDAR_TOP (3531), RADAR_BACK_LEFT (2230), RADAR_BACK_RIGHT (2231), RADAR_FRONT (2231), RADAR_FRONT_LEFT (2282), RADAR_FRONT_RIGHT (2269)
+
+======================================================================
+2. SỐ LƯỢNG RECORD TRONG TỪNG BẢNG JSON (v1.0-mini)
+======================================================================
+  attribute.json             |      8 records | keys=['token', 'name', 'description']
+  calibrated_sensor.json     |    120 records | keys=['token', 'sensor_token', 'translation', 'rotation', 'camera_intrinsic']
+  category.json              |     23 records | keys=['token', 'name', 'description']
+  ego_pose.json              |  31206 records | keys=['token', 'timestamp', 'rotation', 'translation']
+  instance.json              |    911 records | keys=['token', 'category_token', 'nbr_annotations', 'first_annotation_token', 'last_annotation_token']
+  log.json                   |      8 records | keys=['token', 'logfile', 'vehicle', 'date_captured', 'location']
+  map.json                   |      4 records | keys=['category', 'token', 'filename', 'log_tokens']
+  sample.json                |    404 records | keys=['token', 'timestamp', 'prev', 'next', 'scene_token']
+  sample_annotation.json     |  18538 records | keys=['token', 'sample_token', 'instance_token', 'visibility_token', 'attribute_tokens', 'translation', 'size', 'rotation', 'prev', 'next', 'num_lidar_pts', 'num_radar_pts']
+  sample_data.json           |  31206 records | keys=['token', 'sample_token', 'ego_pose_token', 'calibrated_sensor_token', 'timestamp', 'fileformat', 'is_key_frame', 'height', 'width', 'filename', 'prev', 'next']
+  scene.json                 |     10 records | keys=['token', 'log_token', 'nbr_samples', 'first_sample_token', 'last_sample_token', 'name', 'description']
+  sensor.json                |     12 records | keys=['token', 'channel', 'modality']
+  visibility.json            |      4 records | keys=['description', 'token', 'level']
+
+======================================================================
+3. DANH SÁCH 10 SCENES THỰC TẾ
+======================================================================
+  [0] scene-0061   | singapore-onenorth       | 39 samples | Parked truck, construction, intersection, turn left, following a van
+  [1] scene-0103   | boston-seaport           | 40 samples | Many peds right, wait for turning car, long bike rack left, cyclist
+  [2] scene-0553   | boston-seaport           | 41 samples | Wait at intersection, bicycle, large truck, peds crossing crosswalk, ped with stroller
+  [3] scene-0655   | boston-seaport           | 41 samples | Parking lot, parked cars, jaywalker, bendy bus, gardening vehicles
+  [4] scene-0757   | boston-seaport           | 41 samples | Arrive at busy intersection, bus, wait at intersection, bicycle, peds
+  [5] scene-0796   | singapore-queenstown     | 40 samples | Scooter, peds on sidewalk, bus, cars, truck, fake construction worker, bicycle, cross intersection, car overtaking us
+  [6] scene-0916   | singapore-queenstown     | 41 samples | Parking lot, bicycle rack, parked bicycles, bus, many peds, parked scooters, parked motorcycle
+  [7] scene-1077   | singapore-hollandvillage | 41 samples | Night, big street, bus stop, high speed, construction vehicle
+  [8] scene-1094   | singapore-hollandvillage | 40 samples | Night, after rain, many peds, PMD, ped with bag, jaywalker, truck, scooter
+  [9] scene-1100   | singapore-hollandvillage | 40 samples | Night, peds in sidewalk, peds cross crosswalk, scooter, PMD, difficult lighting
+
+======================================================================
+4. TRUY VẾT KHÓA NGOẠI MẪU (scene -> sample -> sample_data -> pose/calib)
+======================================================================
+  scene      : scene-0061 (token=cc8c0bf5...)
+  sample     : ts=1532402927647951 us, nbr_anns=69
+  sample_data: samples/LIDAR_TOP/n015-2018-07-24-11-22-45+0800__LIDAR_TOP__1532402927647951.pcd.bin (is_key_frame=True)
+  sensor     : LIDAR_TOP (lidar)
+  ego_pose   : t=[411.3039349319818, 1180.8903791765097, 0.0], q=[0.5720320396729045, -0.0016977771610471074, 0.011798001930183783, -0.8201446642457809]
+  calib      : t=[0.943713, 0.0, 1.84023], q=[0.7077955119163518, -0.006492242056004365, 0.010646214713995808, -0.7063073142877817]
+
+Hoàn tất! Có thể lưu log vào 01_structure_summary.txt khi chạy chuyển hướng.
